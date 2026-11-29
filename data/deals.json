@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T12:56:44.895689+00:00",
+  "updated_at": "2026-11-29T22:28:28.287902+00:00",
   "fx_rates": {
     "ISK": 1.0,
     "USD": 128.33,
@@ -17,7 +17,7 @@
       "status": "ok",
       "count": 0,
       "error": "",
-      "duration_ms": 1284
+      "duration_ms": 1561
     }
   ],
   "products": []
