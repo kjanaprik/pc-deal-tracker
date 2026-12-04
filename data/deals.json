@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-03T17:50:28.902903+00:00",
+  "updated_at": "2026-12-04T10:06:22.598751+00:00",
   "fx_rates": {
     "ISK": 1.0,
-    "USD": 129.45,
+    "USD": 129.82,
     "EUR": 140.55,
     "GBP": 168.53,
-    "CAD": 90.8
+    "CAD": 91.04
   },
   "fx_source": "Íslandsbanki Mastercard (+2.60% card markup)",
   "total_count": 0,
@@ -14,10 +14,10 @@
       "store": "B&H Price Match",
       "region": "USA/Canada",
       "ships_to_iceland": "Direct",
-      "status": "error",
+      "status": "ok",
       "count": 0,
-      "error": "SerpApi error: Google hasn't returned any results for this query.",
-      "duration_ms": 1098
+      "error": "",
+      "duration_ms": 2402
     }
   ],
   "products": []
