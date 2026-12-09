@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-08T23:06:57.583813+00:00",
+  "updated_at": "2026-12-09T09:41:49.711552+00:00",
   "fx_rates": {
     "ISK": 1.0,
-    "USD": 129.35,
-    "EUR": 140.53,
-    "GBP": 168.03,
-    "CAD": 90.96
+    "USD": 129.58,
+    "EUR": 140.57,
+    "GBP": 168.36,
+    "CAD": 90.87
   },
   "fx_source": "Íslandsbanki Mastercard (+2.60% card markup)",
   "total_count": 0,
@@ -17,7 +17,7 @@
       "status": "ok",
       "count": 0,
       "error": "",
-      "duration_ms": 1420
+      "duration_ms": 1368
     }
   ],
   "products": []
