@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T03:53:15.926927+00:00",
+  "updated_at": "2026-12-19T09:52:12.299175+00:00",
   "fx_rates": {
     "ISK": 1.0,
     "USD": 130.8,
@@ -16,8 +16,8 @@
       "ships_to_iceland": "Direct",
       "status": "ok",
       "count": 0,
-      "error": "Price-protection cooldown (1.0h until next SLC10220CPGV22 scan)",
-      "duration_ms": 0
+      "error": "",
+      "duration_ms": 5214
     }
   ],
   "products": []
