@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-18T23:20:53.452774+00:00",
+  "updated_at": "2026-12-19T03:53:15.926927+00:00",
   "fx_rates": {
     "ISK": 1.0,
-    "USD": 130.67,
+    "USD": 130.8,
     "EUR": 139.95,
-    "GBP": 166.91,
-    "CAD": 90.44
+    "GBP": 167.21,
+    "CAD": 90.48
   },
   "fx_source": "Íslandsbanki Mastercard (+2.60% card markup)",
   "total_count": 0,
@@ -16,8 +16,8 @@
       "ships_to_iceland": "Direct",
       "status": "ok",
       "count": 0,
-      "error": "",
-      "duration_ms": 940
+      "error": "Price-protection cooldown (1.0h until next SLC10220CPGV22 scan)",
+      "duration_ms": 0
     }
   ],
   "products": []
